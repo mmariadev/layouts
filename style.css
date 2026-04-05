@@ -1,0 +1,38 @@
+body {
+    display: flex;
+    align-items: flex-start;
+}
+
+.blue {
+    background-color: blue;
+    padding: 20px;
+}
+
+.yo {
+    background-color: yellow;
+    padding: 25px;
+    margin: 10px;
+}
+
+.red {
+    background-color: yellow;
+    padding-right: 80px;
+}
+
+.green{
+    background-color: yellow;
+    padding-bottom: 84px;
+}
+
+.flex{
+    display: flex;
+}
+
+.coluna{
+    display: flex;
+    flex-direction: column;
+}
+
+.flexstart {
+    display: flex;
+}
